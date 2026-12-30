@@ -90,4 +90,4 @@ if let latest = try await Mojang.latestInfo(type: .release),
 ## 测试与 CI
 
 - 包含离线解析与基础 API 测试，默认无需网络密钥即可运行
-- GitHub Actions：.github/workflows/tests.yml（macos-latest），在 push/pull_request 自动构建与测试
+- GitHub Actions：.github/workflows/tests.yml，在 push/pull_request 自动构建与测试；日常用 `macos-15-intel`，每日 schedule 用 `macos-26`（arm64）完整回归，见 [`docs/ci-runners.md`](docs/ci-runners.md)
